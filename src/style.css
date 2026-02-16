@@ -1,0 +1,12 @@
+:root {
+  --ig-size: var(--ig-size-small);
+}
+
+igx-grid-cell {
+    border-right: 1px solid white;
+}
+
+igc-grid {
+    --row-hover-background: unset !important;
+    --row-hover-text-color: unset !important;
+}
